@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09090f" />
+  <meta name="description" content="Test your electronic music knowledge in TECHNO//PULSE." />
+  <title>TECHNO//PULSE — Music Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Techno Pulse home">
+      <span class="brand-icon">◈</span>
+      TECHNO<span class="brand-accent">//PULSE</span>
+    </a>
+    <span class="live-status">
+      <span class="live-dot"></span> AUDIO CULTURE QUIZ
+    </span>
+  </header>
+
+  <main class="app">
+    <section class="hero" id="start-screen">
+      <div class="eyebrow">
+        <span class="eyebrow-line"></span>
+        THE UNDERGROUND KNOWLEDGE TEST
+      </div>
+
+      <h1>FEEL THE<br /> <span class="gradient-text">FREQUENCY.</span></h1>
+
+      <p class="hero-description">
+        From Detroit origins to Berlin's underground.
+        How deep does your techno knowledge go?
+      </p>
+
+      <div class="equalizer" aria-hidden="true">
+        <span style="--h:35%;--d:0s"></span>
+        <span style="--h:75%;--d:.15s"></span>
+        <span style="--h:48%;--d:.3s"></span>
+        <span style="--h:100%;--d:.1s"></span>
+        <span style="--h:60%;--d:.25s"></span>
+        <span style="--h:85%;--d:.4s"></span>
+        <span style="--h:40%;--d:.2s"></span>
+        <span style="--h:68%;--d:.35s"></span>
+        <span style="--h:95%;--d:.1s"></span>
+        <span style="--h:52%;--d:.3s"></span>
+        <span style="--h:80%;--d:.15s"></span>
+        <span style="--h:35%;--d:.4s"></span>
+        <span style="--h:65%;--d:.2s"></span>
+        <span style="--h:100%;--d:.35s"></span>
+        <span style="--h:45%;--d:.1s"></span>
+        <span style="--h:72%;--d:.25s"></span>
+        <span style="--h:55%;--d:.4s"></span>
+        <span style="--h:90%;--d:.15s"></span>
+        <span style="--h:40%;--d:.3s"></span>
+        <span style="--h:75%;--d:.2s"></span>
+        <span style="--h:50%;--d:.35s"></span>
+        <span style="--h:95%;--d:.1s"></span>
+        <span style="--h:60%;--d:.25s"></span>
+        <span style="--h:80%;--d:.4s"></span>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-value">10</span>
+          <span class="stat-label">QUESTIONS</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value">15<span class="unit">s</span></span>
+          <span class="stat-label">PER QUESTION</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value">1000</span>
+          <span class="stat-label">MAX POINTS</span>
+        </div>
+      </div>
+
+      <button class="btn btn-primary" id="start-btn">
+        ENTER THE SESSION <span aria-hidden="true">↗</span>
+      </button>
+
+      <p class="micro-copy">NO PRESSURE. JUST PURE FREQUENCY.</p>
+    </section>
+
+    <section class="quiz-panel hidden" id="quiz-screen" aria-labelledby="question">
+      <div class="quiz-top">
+        <span class="eyebrow">SESSION IN PROGRESS</span>
+        <div class="score-pill">SCORE <strong id="score">0000</strong></div>
+      </div>
+
+      <div class="progress-track" role="progressbar"
+           aria-label="Quiz progress" aria-valuemin="0"
+           aria-valuemax="10" aria-valuenow="0" id="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+
+      <div class="question-meta">
+        <span id="question-number">QUESTION 01 / 10</span>
+        <span class="timer" id="timer">00:15</span>
+      </div>
+
+      <h2 id="question">Loading question...</h2>
+
+      <div class="answers" id="answers"></div>
+
+      <div class="feedback" id="feedback" aria-live="polite"></div>
+
+      <button class="btn btn-primary next-btn hidden" id="next-btn">
+        NEXT QUESTION <span aria-hidden="true">→</span>
+      </button>
+
+      <div class="quiz-footer">
+        <span>TECHNO//PULSE</span>
+        <span>TRUST YOUR INSTINCTS.</span>
+      </div>
+    </section>
+
+    <section class="result-panel hidden" id="result-screen">
+      <div class="result-symbol" id="result-symbol">✳</div>
+      <p class="eyebrow">SESSION COMPLETE</p>
+      <h2 id="result-title">NICE FREQUENCY.</h2>
+      <p class="result-description" id="result-description"></p>
+
+      <div class="final-score-card">
+        <span class="stat-label">YOUR FINAL SCORE</span>
+        <div class="final-score" id="final-score">0000</div>
+        <div class="result-details">
+          <div>
+            <strong id="correct-count">0/10</strong>
+            <span>CORRECT</span>
+          </div>
+          <div>
+            <strong id="accuracy">0%</strong>
+            <span>ACCURACY</span>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn btn-primary" id="restart-btn">
+        PLAY AGAIN <span aria-hidden="true">↻</span>
+      </button>
+
+      <p class="micro-copy">KEEP EXPLORING THE SOUND.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>EST. IN THE UNDERGROUND</span>
+    <span>BUILT FOR THE LOVE OF TECHNO <span class="footer-dot">●</span></span>
+  </footer>
+</body>
+</html>
