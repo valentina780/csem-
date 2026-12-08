@@ -1,7 +1,13 @@
 
 const QUESTIONS = [
   {
-    question: "Fantasm is associated with which sound?",
+    question: "Which American city is widely recognized as the birthplace of techno?",
+    answers: ["Chicago", "Detroit", "New York", "Los Angeles"],
+    correct: 1,
+    fact: "Detroit's Belleville Three helped shape the early techno sound."
+  },
+  {
+   question: "Fantasm is associated with which sound?",
     answers: [
       "Ambient drone",
       "Industrial and hard techno",
@@ -12,103 +18,53 @@ const QUESTIONS = [
     fact: "Fantasm is known for industrial and hard techno, powerful kicks and dark atmospheres."
   },
   {
-    question: "Which influences are associated with Kruelty's sound?",
-    answers: [
-      "Disco and funk",
-      "Ambient and classical",
-      "Hardstyle and industrial music",
-      "Reggae and dub"
-    ],
+    question: "What is the typical tempo range of many techno tracks?",
+    answers: ["60–80 BPM", "80–100 BPM", "120–140 BPM", "180–200 BPM"],
     correct: 2,
-    fact: "Kruelty blends hard techno with hardstyle and industrial hardcore influences."
+    fact: "Many techno tracks sit around 120–140 BPM, although the genre varies widely."
   },
   {
-    question: "Which of these is one of the artists in your requested lineup?",
-    answers: ["Yoshiko", "Yoshikawa", "Yoshina", "Yoshikooh"],
+    question: "Which piece of equipment is commonly used to create electronic drum patterns?",
+    answers: ["Drum machine", "Film projector", "Turntable needle", "Guitar amplifier"],
     correct: 0,
-    fact: "Yoshiko is on the TECHNO//PULSE featured artist list."
+    fact: "Drum machines such as the Roland TR-909 became iconic in electronic dance music."
   },
   {
-    question: "Which artist name is spelled exactly as requested?",
-    answers: ["Asbak", "Aasbak", "Asbakk", "Asback"],
-    correct: 0,
-    fact: "Asbak is the spelling you supplied."
-  },
-  {
-    question: "Which name belongs to your featured artist roster?",
-    answers: ["USH", "UHS", "U5H", "USHH"],
-    correct: 0,
-    fact: "USH is one of the artists on your list."
-  },
-  {
-    question: "Which spelling matches the artist you named?",
-    answers: [
-      "Toxic Machines",
-      "Toxik Machinery",
-      "Toxic Machinery",
-      "Toxic Machinary"
-    ],
-    correct: 2,
-    fact: "Toxic Machinery is the exact name from your list."
-  },
-  {
-    question: "Which is the correct artist name?",
-    answers: [
-      "Lekkerface",
-      "Lekkerfaces",
-      "Lekkerfase",
-      "Lekkerphases"
-    ],
+    question: "Which German city is especially famous for its underground techno scene?",
+    answers: ["Hamburg", "Berlin", "Cologne", "Dresden"],
     correct: 1,
-    fact: "Lekkerfaces is the spelling you requested."
+    fact: "Berlin became a major techno destination after German reunification."
   },
   {
-    question: "Which name appears on your featured artist list?",
-    answers: ["Hades", "Hadesz", "Hadess", "Hadesz!"],
-    correct: 0,
-    fact: "Hades is included in your artist roster."
-  },
-  {
-    question: "Choose the exact spelling from your list.",
-    answers: ["SLVL", "SLVV", "SIVL", "SLVLL"],
-    correct: 0,
-    fact: "SLVL is the exact name you supplied."
-  },
-  {
-    question: "Which artist name is written correctly?",
+    question: "What does BPM stand for in music?",
     answers: [
-      "Brutalismus 300",
-      "Brutalism 3000",
-      "Brutalismus 3000",
-      "Brutalismus 30000"
-    ],
-    correct: 2,
-    fact: "Brutalismus 3000 is the name you included."
-  },
-  {
-    question: "Which name was included in your artist list?",
-    answers: [
-      "Restricted",
-      "Restrikted",
-      "Restrictted",
-      "Restrikt"
-    ],
-    correct: 0,
-    fact: "Restricted is one of the names featured in this quiz."
-  },
-  {
-    question: "What does BPM mean in electronic music?",
-    answers: [
-      "Bass Pressure Meter",
+      "Bass Pulse Modulation",
       "Beats Per Minute",
-      "Bars Per Melody",
-      "Beat Pattern Machine"
+      "Bars Per Mix",
+      "Beat Phase Movement"
     ],
     correct: 1,
-    fact: "BPM measures musical tempo in beats per minute."
+    fact: "BPM measures tempo by counting beats per minute."
   },
   {
-    question: "Which description best fits industrial techno?",
+    question: "Which artist is strongly associated with the alias Plastikman?",
+    answers: ["Richie Hawtin", "Sven Väth", "Paul Kalkbrenner", "Carl Cox"],
+    correct: 0,
+    fact: "Richie Hawtin developed the minimalist electronic project Plastikman."
+  },
+  {
+    question: "What is a kick drum in a typical techno track?",
+    answers: [
+      "A high-pitched melody",
+      "A sustained vocal effect",
+      "A low-frequency rhythmic drum hit",
+      "A type of synthesizer filter"
+    ],
+    correct: 2,
+    fact: "The kick supplies the low-frequency pulse that drives much of techno."
+  },
+  {
+  question: "Which description best fits industrial techno?",
     answers: [
       "Soft acoustic guitar and vocals",
       "Orchestral strings as the main focus",
@@ -116,124 +72,58 @@ const QUESTIONS = [
       "Slow piano ballads"
     ],
     correct: 2,
-    fact: "Industrial techno often uses abrasive textures, mechanical sounds and forceful percussion."
+    fact: "Industrial techno often uses abrasive textures, mechanical sounds and forceful percussion."."
   },
   {
-    question: "What is schranz generally known for?",
+    question: "What is the main role of a DJ during a seamless club mix?",
     answers: [
-      "Fast, pounding and distorted techno",
-      "Slow ambient soundscapes",
-      "Acoustic folk melodies",
-      "Relaxed lounge music"
-    ],
-    correct: 0,
-    fact: "Schranz is a hard, driving techno style associated with repetitive, forceful rhythms."
-  },
-  {
-    question: "What is a common characteristic of hard techno?",
-    answers: [
-      "No percussion",
-      "Only acoustic instruments",
-      "Very quiet, beatless arrangements",
-      "Forceful kicks and intense energy"
+      "Tune acoustic instruments",
+      "Write lyrics for every track",
+      "Keep tracks playing at different speeds without transitions",
+      "Blend tracks and manage transitions"
     ],
     correct: 3,
-    fact: "Hard techno often emphasizes heavy kicks, high energy and driving rhythms."
+    fact: "DJs use timing, beatmatching and transitions to connect tracks into a continuous set."
   },
   {
-    question: "What does uptempo generally suggest in hardcore dance music?",
+    question: "Which technique gradually removes or boosts frequency ranges during a mix?",
+    answers: ["Equalization (EQ)", "Quantization", "Sidechain triggering", "Sampling"],
+    correct: 0,
+    fact: "EQ adjusts frequency bands, helping DJs blend tracks without muddying the sound."
+  },
+  {
+    question: "What is a synthesizer primarily designed to do?",
     answers: [
-      "A slower tempo than ambient music",
-      "A very fast, high-energy style",
-      "Music without a beat",
-      "An acoustic recording technique"
+      "Print music notation",
+      "Generate or manipulate electronic sounds",
+      "Measure room temperature",
+      "Amplify a microphone only"
     ],
     correct: 1,
-    fact: "Uptempo hardcore is characterized by very fast tempos and intense energy."
+    fact: "Synthesizers generate or shape sound using oscillators, filters and other processes."
   },
   {
-    question: "What is a bounce-oriented dance track trying to create?",
-    answers: [
-      "A completely beatless atmosphere",
-      "A free-time orchestral passage",
-      "A springy, propulsive groove",
-      "A spoken-word-only performance"
-    ],
+    question: "Which style is especially associated with a fast, hard, pounding sound?",
+    answers: ["Ambient", "Downtempo", "Hard techno", "Chillout"],
     correct: 2,
-    fact: "Bounce-oriented tracks emphasize a lively groove that encourages rhythmic movement."
+    fact: "Hard techno typically emphasizes intense energy, forceful drums and driving rhythms."
   },
   {
-    question: "In electronic music, what is a kick drum?",
+    question: "What is a synthesizer oscillator responsible for?",
     answers: [
-      "A low-frequency drum hit",
-      "A high melodic lead",
-      "A vocal recording effect",
-      "A type of lighting fixture"
+      "Generating a basic sound waveform",
+      "Storing a DJ playlist",
+      "Measuring dance-floor size",
+      "Adjusting speaker placement"
     ],
     correct: 0,
-    fact: "The kick drum provides a powerful low-frequency rhythmic foundation."
+    fact: "Oscillators produce waveforms that can be shaped into electronic sounds."
   },
   {
-    question: "What is a bochka in common Russian dance-music slang?",
-    answers: [
-      "A light show",
-      "A vocal melody",
-      "A DJ headphone",
-      "A kick or bass drum"
-    ],
-    correct: 3,
-    fact: "Bochka literally means barrel and is used colloquially for a bass drum or kick in some Russian-speaking dance contexts."
-  },
-  {
-    question: "Which city is widely recognized as the birthplace of techno?",
-    answers: ["Detroit", "Madrid", "Oslo", "Vienna"],
-    correct: 0,
-    fact: "Detroit played a foundational role in the development of techno in the 1980s."
-  },
-  {
-    question: "Which instrument is commonly used to create acid-style squelching sounds?",
-    answers: [
-      "A grand piano",
-      "A Roland TB-303-style bass synthesizer",
-      "A saxophone",
-      "A concert harp"
-    ],
+    question: "Which term describes a repeating musical pattern?",
+    answers: ["Reverb", "Loop", "Limiter", "Pitch bend"],
     correct: 1,
-    fact: "The Roland TB-303 became famous for its resonant, squelchy acid bass sound."
-  },
-  {
-    question: "What does a DJ use EQ for when mixing tracks?",
-    answers: [
-      "To change the venue's lighting",
-      "To write lyrics",
-      "To adjust frequency ranges",
-      "To increase the number of tracks automatically"
-    ],
-    correct: 2,
-    fact: "Equalization adjusts bass, midrange and treble frequencies to help tracks blend."
-  },
-  {
-    question: "What is the main purpose of beatmatching?",
-    answers: [
-      "To synchronize the tempos of tracks",
-      "To make every track the same key",
-      "To remove all bass frequencies",
-      "To add vocals to instrumentals"
-    ],
-    correct: 0,
-    fact: "Beatmatching aligns track tempos so their beats can flow together."
-  },
-  {
-    question: "Which spelling matches the artist Fantasm?",
-    answers: ["Fantasm", "Phantasm", "Fantazm", "Fantasmn"],
-    correct: 0,
-    fact: "Fantasm is the exact artist name used in this quiz."
-  },
-  {
-    question: "Which spelling matches the artist Kruelty?",
-    answers: ["Cruelty", "Krueltee", "Kruelty", "Kruelti"],
-    correct: 2,
-    fact: "Kruelty is the exact artist name used in this quiz."
+    fact: "A loop repeats a section of audio or musical material."
   }
 ];
 
@@ -268,6 +158,7 @@ let answered = false;
 let acceptingAnswers = false;
 let gameId = 0;
 
+// Shuffle an array using Fisher–Yates.
 function shuffle(array) {
   const shuffled = [...array];
 
@@ -283,6 +174,7 @@ function showScreen(screen) {
   startScreen.classList.add("hidden");
   quizScreen.classList.add("hidden");
   resultScreen.classList.add("hidden");
+
   screen.classList.remove("hidden");
 }
 
@@ -296,17 +188,22 @@ function startGame() {
   answered = false;
   acceptingAnswers = false;
 
+  // Select ten random questions and randomize answer positions.
   quizQuestions = shuffle(QUESTIONS)
     .slice(0, TOTAL_QUESTIONS)
-    .map((item) => ({
-      ...item,
-      answers: shuffle(
+    .map((item) => {
+      const answers = shuffle(
         item.answers.map((text, index) => ({
           text,
           correct: index === item.correct
         }))
-      )
-    }));
+      );
+
+      return {
+        ...item,
+        answers
+      };
+    });
 
   scoreDisplay.textContent = "0000";
   showScreen(quizScreen);
@@ -321,13 +218,15 @@ function renderQuestion() {
   timeLeft = TIME_LIMIT;
 
   const item = quizQuestions[currentIndex];
+  const questionId = currentIndex + 1;
 
   questionNumber.textContent =
-    `QUESTION ${String(currentIndex + 1).padStart(2, "0")} / ${TOTAL_QUESTIONS}`;
+    `QUESTION ${String(questionId).padStart(2, "0")} / ${TOTAL_QUESTIONS}`;
 
   questionText.textContent = item.question;
   feedbackDisplay.textContent = "";
   feedbackDisplay.className = "feedback";
+
   nextBtn.classList.add("hidden");
   timerDisplay.classList.remove("urgent");
 
@@ -373,14 +272,14 @@ function renderQuestion() {
 }
 
 function updateTimer() {
-  timerDisplay.textContent =
-    `00:${String(timeLeft).padStart(2, "0")}`;
+  timerDisplay.textContent = `00:${String(timeLeft).padStart(2, "0")}`;
 
   timerDisplay.classList.toggle("urgent", timeLeft <= 5);
 }
 
 function selectAnswer(index) {
   if (!acceptingAnswers || answered) return;
+
   finishQuestion(index);
 }
 
@@ -389,6 +288,7 @@ function finishQuestion(selectedIndex) {
 
   answered = true;
   acceptingAnswers = false;
+
   clearInterval(timerId);
 
   const item = quizQuestions[currentIndex];
@@ -452,6 +352,7 @@ function nextQuestion() {
 function showResults() {
   clearInterval(timerId);
   acceptingAnswers = false;
+
   showScreen(resultScreen);
 
   document.getElementById("final-score").textContent =
@@ -495,3 +396,4 @@ function showResults() {
 startBtn.addEventListener("click", startGame);
 nextBtn.addEventListener("click", nextQuestion);
 restartBtn.addEventListener("click", startGame);
+
