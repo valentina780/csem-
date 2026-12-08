@@ -396,4 +396,3 @@ function showResults() {
 startBtn.addEventListener("click", startGame);
 nextBtn.addEventListener("click", nextQuestion);
 restartBtn.addEventListener("click", startGame);
-
