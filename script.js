@@ -8,15 +8,15 @@ const QUESTIONS = [
     fact: "Detroit's Belleville Three helped shape the early techno sound."
   },
   {
-    question: "Which three producers are known as the Belleville Three?",
+  question: "Fantasm is associated with which sound?",
     answers: [
-      "Jeff Mills, Carl Craig, Richie Hawtin",
-      "Daft Punk, Justice, Kavinsky",
-      "Juan Atkins, Derrick May, Kevin Saunderson",
-      "Aphex Twin, Squarepusher, Autechre"
+      "Ambient drone",
+      "Industrial and hard techno",
+      "Acoustic jazz",
+      "Liquid drum and bass"
     ],
     correct: 2,
-    fact: "Juan Atkins, Derrick May and Kevin Saunderson were pioneers of Detroit techno."
+    fact: "Fantasm is known for industrial and hard techno, powerful kicks and dark atmospheres."
   },
   {
     question: "What is the typical tempo range of many techno tracks?",
@@ -48,10 +48,15 @@ const QUESTIONS = [
     fact: "BPM measures tempo by counting beats per minute."
   },
   {
-    question: "Which artist is strongly associated with the alias Plastikman?",
-    answers: ["Richie Hawtin", "Sven Väth", "Paul Kalkbrenner", "Carl Cox"],
+  question: "What is schranz generally known for?",
+    answers: [
+      "Fast, pounding and distorted techno",
+      "Slow ambient soundscapes",
+      "Acoustic folk melodies",
+      "Relaxed lounge music"
+    ],
     correct: 0,
-    fact: "Richie Hawtin developed the minimalist electronic project Plastikman."
+    fact: "Schranz is a hard, driving techno style associated with repetitive, forceful rhythms."
   },
   {
     question: "What is a kick drum in a typical techno track?",
