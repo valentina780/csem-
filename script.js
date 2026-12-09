@@ -9,13 +9,8 @@ const QUESTIONS = [
   },
   {
   question: "Fantasm is associated with which sound?",
-    answers: [
-      "Ambient drone",
-      "Industrial and hard techno",
-      "Acoustic jazz",
-      "Liquid drum and bass"
-    ],
-    correct: 2,
+    answers: ["Ambient drone", "Industrial and hard techno", "Acoustic jazz", "Liquid drum and bass" ],
+    correct: 1,
     fact: "Fantasm is known for industrial and hard techno, powerful kicks and dark atmospheres."
   },
   {
