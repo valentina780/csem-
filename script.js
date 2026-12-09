@@ -123,7 +123,7 @@ const QUESTIONS = [
   }
 ];
 
-const TOTAL_QUESTIONS = 10;
+const TOTAL_QUESTIONS = 15;
 const TIME_LIMIT = 15;
 const POINTS_PER_ANSWER = 100;
 
