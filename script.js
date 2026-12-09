@@ -321,7 +321,7 @@ function finishQuestion(selectedIndex) {
   scoreDisplay.textContent = String(score).padStart(4, "0");
 
   progressFill.style.width =
-    `${((currentIndex + 1) / TOTAL_QUESTIONS) * 100}%`;
+    `${((currentIndex + 1) / TOTAL_QUESTIONS) * 150}%`;
 
   progressTrack.setAttribute("aria-valuenow", currentIndex + 1);
 
@@ -358,7 +358,7 @@ function showResults() {
     `${correctCount}/${TOTAL_QUESTIONS}`;
 
   document.getElementById("accuracy").textContent =
-    `${Math.round((correctCount / TOTAL_QUESTIONS) * 100)}%`;
+    `${Math.round((correctCount / TOTAL_QUESTIONS) * 150)}%`;
 
   let title;
   let description;
